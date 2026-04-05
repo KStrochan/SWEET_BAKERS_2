@@ -3,285 +3,389 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sweet Bakers — Бренди, які продають себе візуально</title>
-  <meta name="description" content="Sweet Bakers — презентаційний сайт виробника брендів Molinero, Boni Sano, Rodeo та Elly для клієнтських презентацій і продажів." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <title>Sweet Bakers — Смаколики з душею</title>
   <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet" />
 </head>
 <body>
-<div class="ambient ambient--one"></div>
-<div class="ambient ambient--two"></div>
-<div class="ambient ambient--three"></div>
 
-<header class="header" id="top">
-  <div class="container header__inner">
-    <a href="#top" class="brand">
-      <img src="assets/cutouts/sweet-bakers-logo.png" alt="Sweet Bakers" class="brand__logo">
-      <span class="brand__text">
-        <strong>Sweet Bakers</strong>
-        <small>Портфель брендів для полиці, дистрибуції та впевненої презентації</small>
-      </span>
-    </a>
+  <!-- HEADER / NAV -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#hero" class="logo">
+        <!-- SVG-логотип Sweet Bakers -->
+        <svg class="logo__svg" viewBox="0 0 220 80" xmlns="http://www.w3.org/2000/svg">
+          <!-- Chef hat -->
+          <ellipse cx="72" cy="28" rx="22" ry="16" fill="#5a3a1a"/>
+          <ellipse cx="60" cy="24" rx="13" ry="11" fill="#5a3a1a"/>
+          <ellipse cx="84" cy="24" rx="13" ry="11" fill="#5a3a1a"/>
+          <rect x="50" y="34" width="44" height="8" rx="4" fill="#5a3a1a"/>
+          <!-- Text Sweet -->
+          <text x="105" y="32" font-family="Georgia, serif" font-size="22" font-style="italic" font-weight="400" fill="#5a3a1a">Sweet</text>
+          <!-- Text Bakers -->
+          <text x="100" y="58" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#5a3a1a">Bakers</text>
+          <!-- Underline -->
+          <line x1="100" y1="65" x2="210" y2="65" stroke="#5a3a1a" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#about" class="nav__link">Про нас</a>
+        <a href="#brands" class="nav__link">Бренди</a>
+        <a href="#products" class="nav__link">Продукція</a>
+        <a href="#contact" class="nav__link">Контакти</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
 
-    <nav class="nav" id="nav">
-      <a href="#about">Про компанію</a>
-      <a href="#brands">Бренди</a>
-      <a href="#portfolio">Портфоліо</a>
-      <a href="#sales">Чому це продається</a>
-      <a href="#contact">Контакти</a>
-    </nav>
-
-    <button class="menu-btn" id="menuBtn" aria-label="Меню">☰</button>
-  </div>
-</header>
-
-<main>
-  <section class="hero">
-    <div class="container hero__grid">
-      <div class="hero__copy reveal">
-        <img src="assets/cutouts/sweet-bakers-logo.png" alt="Sweet Bakers logo" class="hero__brand-logo">
-        <span class="eyebrow">Brand portfolio presentation</span>
-        <h1>Sweet Bakers — виробник брендів, які легко презентувати, легко зрозуміти і важко забути.</h1>
-        <p>
-          Sweet Bakers — це виробник сучасних кондитерських брендів у кількох категоріях: вафлі та вафельні трубочки, зернове печиво, sandwich cookies, Fantuci з фруктовими начинками, а також маршмелоу-десерти та глазуровані батончики. Портфель сформований так, щоб кожен бренд мав власний стиль, власну цільову аудиторію та чітку роль у продажі, а разом усі лінійки створювали сильну, різноманітну і професійну пропозицію для ринку.
-        </p>
-
-        <div class="hero__actions">
-          <a href="#brands" class="btn btn--primary">Показати бренди</a>
-          <a href="#sales" class="btn btn--secondary">Аргументи для клієнта</a>
-        </div>
-
-        <div class="hero__note"><strong>Для кого цей сайт:</strong> для торгових мереж, дистриб’юторів, партнерів і клієнтів, яким потрібно за кілька хвилин зрозуміти асортимент, логіку брендів і силу візуальної подачі Sweet Bakers.</div><div class="hero__chips">
-          <span>Яскрава полиця</span>
-          <span>Різні категорії</span>
-          <span>Імпульсна покупка</span>
-          <span>Зручні формати</span>
-        </div>
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-shapes">
+      <div class="shape shape--1"></div>
+      <div class="shape shape--2"></div>
+      <div class="shape shape--3"></div>
+    </div>
+    <div class="hero__content">
+      <span class="hero__tag">Ласкаво просимо</span>
+      <h1 class="hero__title">Смаколики,<br><em>що надихають</em></h1>
+      <p class="hero__desc">Ми виробляємо кондитерські вироби преміальної якості під власними торговими марками. Вафлі, маршмелоу, печиво — для кожного смаку.</p>
+      <div class="hero__actions">
+        <a href="#products" class="btn btn--primary">Переглянути продукцію</a>
+        <a href="#contact" class="btn btn--outline">Зв'язатися з нами</a>
       </div>
-
-      <div class="hero__scene reveal">
-        <div class="scene-card scene-card--pink">
-          <img src="assets/cutouts/elly-dessert-choco.png" alt="Elly dessert" class="float float--a">
-          <img src="assets/cutouts/rodeo-vanilla.png" alt="Rodeo" class="float float--b">
-          <img src="assets/cutouts/molinero-salt-caramel-sticks.png" alt="Molinero" class="float float--c">
-          <img src="assets/cutouts/fantuci-red.png" alt="Fantuci" class="float float--d">
-          <div class="scene-badge">4 бренди • 1 виробник</div>
+    </div>
+    <div class="hero__visual">
+      <div class="hero__circle">
+        <div class="hero__emoji-ring">
+          <span style="--i:0">🧁</span>
+          <span style="--i:1">🍪</span>
+          <span style="--i:2">🍫</span>
+          <span style="--i:3">🥐</span>
+          <span style="--i:4">🍬</span>
+          <span style="--i:5">🎂</span>
+        </div>
+        <div class="hero__logo-center">
+          <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="70" cy="70" r="70" fill="#fff3e8"/>
+            <ellipse cx="70" cy="42" rx="22" ry="16" fill="#5a3a1a"/>
+            <ellipse cx="58" cy="38" rx="13" ry="11" fill="#5a3a1a"/>
+            <ellipse cx="82" cy="38" rx="13" ry="11" fill="#5a3a1a"/>
+            <rect x="48" y="50" width="44" height="8" rx="4" fill="#5a3a1a"/>
+            <text x="70" y="85" font-family="Georgia,serif" font-size="16" font-style="italic" fill="#5a3a1a" text-anchor="middle">Sweet</text>
+            <text x="70" y="108" font-family="Georgia,serif" font-size="20" font-weight="700" fill="#5a3a1a" text-anchor="middle">Bakers</text>
+          </svg>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="confidence-strip">
-    <div class="container confidence-strip__grid">
-      <article>
-        <strong>Портфель брендів</strong><span>Компанія виглядає як системний виробник з логічно побудованими продуктовими лінійками.</span>
-      </article>
-      <article>
-        <strong>Продукти для різних сценаріїв</strong><span>Сімейне споживання, дитячий сегмент, перекус у дорозі, імпульсна покупка та modern trade.</span>
-      </article>
-      <article>
-        <strong>Презентація для клієнта</strong><span>Сайт одразу показує, хто ви, які бренди виробляєте і чому ваше портфоліо виглядає сильно.</span>
-      </article>
-    </div>
-  </section>
-
-  <section class="section about" id="about">
-    <div class="container about__grid">
-      <div class="about__card reveal">
-        <img src="assets/cutouts/sweet-bakers-logo.png" alt="Sweet Bakers logo">
-      </div>
-      <div class="about__copy reveal">
-        <span class="eyebrow">Про компанію</span>
-        <h2>Sweet Bakers — виробник, який розвиває сильні бренди під різні категорії, різні канали продажу і різні сценарії споживання.</h2>
-        <p>
-          У портфелі компанії є кілька окремих бренд-світів. Molinero відповідає за вафельну категорію і формує образ теплого, зрозумілого family-продукту з виразною смаковою подачею. Boni Sano працює з категорією зернового та борошняного печива, а також зручних десертних форматів на щодень. Rodeo закриває дитячий та підлітковий сегмент у категорії sandwich cookies, де важливі емоція, форма та імпульс. Elly створює легкий, сучасний dessert-настрій у категорії маршмелоу-десертів і батончиків.
-        </p>
-        <p>
-          Така структура дозволяє Sweet Bakers виглядати не як виробник одного продукту, а як компанія з цілісним, добре продуманим бренд-портфелем, де кожна лінійка працює на свою аудиторію і на свій тип полиці.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section brands" id="brands">
+  <!-- ABOUT -->
+  <section class="about" id="about">
     <div class="container">
-      <div class="section-head reveal">
-        <div>
-          <span class="eyebrow">Бренди</span>
-          <h2>Кожен бренд у портфелі Sweet Bakers має свою чітку комерційну логіку.</h2>
+      <div class="section-label">Про компанію</div>
+      <h2 class="section-title">Робимо солодке <span>з душею</span></h2>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>Sweet Bakers — українська компанія, що виробляє кондитерські вироби преміальної якості під власними торговими марками. Наша продукція поєднує традиційні рецептури та сучасні смаки, які подобаються і дітям, і дорослим.</p>
+          <p>Ми пишаємося тим, що пропонуємо ринку унікальні продукти з яскравим дизайном, чудовою текстурою та насиченим смаком — за доступними цінами.</p>
         </div>
-        <p>Нижче не просто назви брендів. Це готова структура для клієнтської презентації: що це за продукт, кому він потрібен і чому він виглядає сильним на полиці.</p>
-      </div>
-
-      <div class="brand-story-grid">
-        <article class="brand-story brand-story--yellow reveal">
-          <div class="brand-story__visual">
-            <img src="assets/cutouts/molinero-logo.png" alt="Molinero">
-            <img src="assets/cutouts/molinero-coconut-wafer.png" alt="Molinero Coconut" class="brand-story__product">
+        <div class="about__stats">
+          <div class="stat-card">
+            <div class="stat-card__num">3</div>
+            <div class="stat-card__label">торгові марки</div>
           </div>
-          <div class="brand-story__content">
-            <h3>Molinero</h3>
-            <p class="brand-story__extra">Основна сила бренду — класична вафельна категорія, подана сучасно, помітно і апетитно.</p>
-            <p class="brand-story__lead">Теплий, апетитний і дуже зрозумілий бренд вафельної категорії.</p>
-            <p>Molinero — це бренд хрустких вафель і вафельних трубочок з популярними, зрозумілими смаками: шоколад, молоко-ваніль, кокос, солона карамель. Це продуктова лінійка для широкого споживача: вона добре виглядає, швидко зчитується на полиці та створює відчуття доступного premium. Для клієнта це категорія, яку легко продавати завдяки зрозумілій смаковій матриці та сильній візуальній подачі.</p>
-            <ul>
-              <li>хрустка текстура та ніжний крем</li>
-              <li>смаки, які легко пояснити і легко продавати</li>
-              <li>виразна жовта упаковка з високою shelf visibility</li>
-              <li>відчуття доступного premium</li>
-            </ul>
+          <div class="stat-card">
+            <div class="stat-card__num">20+</div>
+            <div class="stat-card__label">продуктів у лінійці</div>
           </div>
-        </article>
-
-        <article class="brand-story brand-story--green reveal">
-          <div class="brand-story__visual">
-            <img src="assets/cutouts/boni-sano-logo.png" alt="Boni Sano">
-            <img src="assets/cutouts/boni-5-grains-box.png" alt="Boni Sano" class="brand-story__product">
+          <div class="stat-card">
+            <div class="stat-card__num">4</div>
+            <div class="stat-card__label">категорії смаків</div>
           </div>
-          <div class="brand-story__content">
-            <h3>Boni Sano</h3>
-            <p class="brand-story__extra">Це бренд для клієнтів, яким потрібна ширша пропозиція у категорії печива та десертних форматів на щодень.</p>
-            <p class="brand-story__lead">Сучасний бренд для щоденного споживання, де поєднані зручність, зернова тематика і різні формати продукту.</p>
-            <p>Boni Sano об’єднує зернове печиво, індивідуально запаковані формати для перекусу та Fantuci — десерти з фруктово-ягідним конфітюром. Це бренд для споживача, який цінує поєднання зручності, сучасного вигляду та зрозумілого продуктового змісту. Для торгової мережі чи дистриб’ютора це лінійка, яка може працювати і в щоденному кошику, і в сегменті швидкого перекусу.</p>
-            <ul>
-              <li>зернова та борошняна категорія в одному брендовому світі</li>
-              <li>зручні порційні рішення</li>
-              <li>продукти для школи, дороги, офісу та щоденного перекусу</li>
-              <li>сильне поєднання практичності та дизайну</li>
-            </ul>
+          <div class="stat-card">
+            <div class="stat-card__num">UA</div>
+            <div class="stat-card__label">власне виробництво</div>
           </div>
-        </article>
-
-        <article class="brand-story brand-story--red reveal">
-          <div class="brand-story__visual">
-            <img src="assets/cutouts/rodeo-vanilla-box.png" alt="Rodeo">
-            <img src="assets/cutouts/rodeo-cherry.png" alt="Rodeo Cherry" class="brand-story__product">
-          </div>
-          <div class="brand-story__content">
-            <h3>Rodeo</h3>
-            <p class="brand-story__extra">Rodeo легко запам’ятовується завдяки комбінації продукту, кольору та комунікації через тему машин.</p>
-            <p class="brand-story__lead">Бренд із виразною дитячою енергією, сильним характером та миттєвим візуальним залученням.</p>
-            <p>Rodeo — це sandwich cookies з кремовою начинкою та яскравим дизайном, де головний елемент комунікації — машини, динаміка і гра. Це продукт, який одразу притягує увагу дітей та підлітків, а для батьків залишається зрозумілим і знайомим форматом. Для клієнта це сильна імпульсна позиція з чітким візуальним кодом і добрим потенціалом у дитячому сегменті.</p>
-            <ul>
-              <li>контраст текстур: хрустке + м’яке</li>
-              <li>дитяча та підліткова привабливість</li>
-              <li>ванільний і вишневий смаки</li>
-              <li>компактний формат для перекусу</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="brand-story brand-story--teal reveal" id="elly">
-          <div class="brand-story__visual">
-            <img src="assets/cutouts/elly-logo.png" alt="Elly">
-            <img src="assets/cutouts/elly-dessert-coconut.png" alt="Elly Coconut" class="brand-story__product">
-          </div>
-          <div class="brand-story__content">
-            <h3>Elly</h3>
-            <p class="brand-story__extra">Elly додає в портфель м’якість, емоцію та виразний десертний настрій, який добре працює в імпульсному сегменті.</p>
-            <p class="brand-story__lead">Емоційний бренд маршмелоу-десертів, який виглядає легко, яскраво, сучасно і дуже привабливо на полиці.</p>
-            <p>Elly охоплює одразу кілька форматів: глазуровані батончики, десерти з маршмелоу та жувальний маршмелоу у doypack. Це бренд, що працює через м’яку текстуру, легкий dessert-образ і яскраву кольорову айдентику. Для клієнта Elly виглядає як сучасна, емоційна лінійка з високою імпульсною привабливістю та хорошим потенціалом для дитячої і сімейної аудиторії.</p>
-            <ul>
-              <li>повітряна текстура та легкий смак</li>
-              <li>яскраві кольори та dessert mood</li>
-              <li>сильний потенціал для дитячої та сімейної аудиторії</li>
-              <li>упаковка, що продає емоцію</li>
-            </ul>
-          </div>
-        </article>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section portfolio" id="portfolio">
+  <!-- BRANDS -->
+  <section class="brands" id="brands">
     <div class="container">
-      <div class="section-head reveal">
-        <div>
-          <span class="eyebrow">Портфоліо</span>
-          <h2>Асортимент, який можна показувати як вітрину брендової сили.</h2>
+      <div class="section-label">Наші бренди</div>
+      <h2 class="section-title">Три марки — <span>один стандарт</span></h2>
+      <div class="brands__grid">
+
+        <div class="brand-card brand-card--molinero" data-brand="molinero">
+          <div class="brand-card__icon">🧇</div>
+          <div class="brand-card__name">Molinero</div>
+          <div class="brand-card__sub">Traditional Values</div>
+          <p class="brand-card__desc">Вафельна продукція преміальної якості — трубочки та вафлі у найпопулярніших смаках.</p>
+          <a href="#molinero" class="brand-card__link">Переглянути →</a>
         </div>
-        <p>Фільтрація допомагає швидко перемикатися між брендами під час зустрічі з клієнтом або презентації для мережі.</p>
-      </div>
 
-      <div class="filters reveal" id="filters">
-        <button class="filter active" data-filter="all">Усе портфоліо</button>
-        <button class="filter" data-filter="molinero">Molinero</button>
-        <button class="filter" data-filter="bonisano">Boni Sano</button>
-        <button class="filter" data-filter="rodeo">Rodeo</button>
-        <button class="filter" data-filter="elly">Elly</button>
-      </div>
+        <div class="brand-card brand-card--bonisano" data-brand="bonisano">
+          <div class="brand-card__icon">🌾</div>
+          <div class="brand-card__name">BoniSano</div>
+          <div class="brand-card__sub">Handcraft · Made with Love</div>
+          <p class="brand-card__desc">Борошняна продукція з цікавими рецептурами — зернове печиво, Fantuci та Rodeo.</p>
+          <a href="#bonisano" class="brand-card__link">Переглянути →</a>
+        </div>
 
-      <div class="products-grid" id="productsGrid"></div>
+        <div class="brand-card brand-card--elly" data-brand="elly">
+          <div class="brand-card__icon">☁️</div>
+          <div class="brand-card__name">Elly</div>
+          <div class="brand-card__sub">Преміальна легкість</div>
+          <p class="brand-card__desc">Повітряний маршмелоу та глазуровані батончики — десерт, що тане в роті.</p>
+          <a href="#elly" class="brand-card__link">Переглянути →</a>
+        </div>
+
+      </div>
     </div>
   </section>
 
-  <section class="section sales" id="sales">
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
     <div class="container">
-      <div class="section-head reveal">
-        <div>
-          <span class="eyebrow">Чому це продається</span>
-          <h2>Аргументи, які допомагають клієнту швидко зрозуміти, чому Sweet Bakers — сильний виробник з якісним портфелем брендів.</h2>
+      <div class="section-label">Продукція</div>
+      <h2 class="section-title">Наш асортимент</h2>
+
+      <!-- Filter tabs -->
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-tab active" data-filter="all">Усі</button>
+        <button class="filter-tab" data-filter="molinero">Molinero</button>
+        <button class="filter-tab" data-filter="bonisano">BoniSano</button>
+        <button class="filter-tab" data-filter="elly">Elly</button>
+      </div>
+
+      <div class="products__grid" id="productsGrid">
+
+        <!-- MOLINERO -->
+        <div class="product-card" data-brand="molinero" id="molinero">
+          <div class="product-card__badge molinero">Molinero</div>
+          <div class="product-card__emoji">🧇</div>
+          <h3 class="product-card__name">Вафельні трубочки</h3>
+          <p class="product-card__flavors">Кокос · Солона карамель · Шоколад-фундук · Пряжене молоко</p>
+          <ul class="product-card__advantages">
+            <li>Ніжна та хрустка текстура тіста</li>
+            <li>М'який крем з насиченим смаком</li>
+            <li>Упаковка 140 г — зручно для родини</li>
+            <li>Яскрава жовта упаковка</li>
+          </ul>
         </div>
-        <p>Цей блок потрібен для того, щоб сайт працював як реальний інструмент продажу, а не просто як гарна презентація.</p>
-      </div>
 
-      <div class="sales-grid">
-        <article class="sales-card reveal">
-          <h3>Портфель виглядає системно</h3>
-          <p>Клієнт бачить не набір окремих SKU, а цілісного виробника з кількома сильними брендами, різними категоріями та зрозумілою архітектурою портфеля.</p>
-        </article>
-        <article class="sales-card reveal">
-          <h3>Кожен бренд має чітку роль</h3>
-          <p>Легко пояснити, який бренд закриває family-сегмент, який працює на зерновий та щоденний перекус, який — на дитячу аудиторію, а який — на легкий десертний імпульс.</p>
-        </article>
-        <article class="sales-card reveal">
-          <h3>Упаковка сама продає</h3>
-          <p>Яскраві кольори, впізнавані форми та зрозуміла смакова комунікація допомагають продукту працювати з полиці.</p>
-        </article>
-        <article class="sales-card reveal">
-          <h3>Сайт говорить замість довгого пітчу</h3>
-          <p>На переговорах достатньо відкрити сайт, щоб партнер одразу побачив: компанія системна, бренди продумані, упаковка сильна, а портфель готовий до професійної презентації.</p>
-        </article>
+        <div class="product-card" data-brand="molinero">
+          <div class="product-card__badge molinero">Molinero</div>
+          <div class="product-card__emoji">🍪</div>
+          <h3 class="product-card__name">Вафлі квадратні</h3>
+          <p class="product-card__flavors">Кокос · Солона карамель · Шоколад · Молоко-ваніль</p>
+          <ul class="product-card__advantages">
+            <li>Тонесенька хрустка текстура</li>
+            <li>Маленька квадратна форма — зручно їсти</li>
+            <li>Підходить і дітям, і дорослим</li>
+            <li>Гармонійне поєднання вафлі та начинки</li>
+          </ul>
+        </div>
+
+        <!-- BONISANO -->
+        <div class="product-card" data-brand="bonisano" id="bonisano">
+          <div class="product-card__badge bonisano">BoniSano</div>
+          <div class="product-card__emoji">🌾</div>
+          <h3 class="product-card__name">Зернове печиво</h3>
+          <p class="product-card__flavors">Добре зерно · Кокос & вівсянка · П'ять злаків · Корисне зернове</p>
+          <ul class="product-card__advantages">
+            <li>Натуральна злакова основа</li>
+            <li>Легкий та сучасний десерт</li>
+            <li>Зручно брати в школу чи на роботу</li>
+            <li>Індивідуальна упаковка — свіжість гарантована</li>
+          </ul>
+        </div>
+
+        <div class="product-card" data-brand="bonisano">
+          <div class="product-card__badge bonisano">BoniSano</div>
+          <div class="product-card__emoji">🫐</div>
+          <h3 class="product-card__name">Десерт Fantuci</h3>
+          <p class="product-card__flavors">Абрикос · Малина · Вишня · Чорна смородина</p>
+          <ul class="product-card__advantages">
+            <li>Багато фруктово-ягідної начинки</li>
+            <li>Порційний міні-формат</li>
+            <li>Стильна коробка — помітна на полиці</li>
+            <li>Не пряник — це Fantuci!</li>
+          </ul>
+        </div>
+
+        <div class="product-card" data-brand="bonisano">
+          <div class="product-card__badge bonisano">BoniSano</div>
+          <div class="product-card__emoji">🚗</div>
+          <h3 class="product-card__name">Печиво Rodeo</h3>
+          <p class="product-card__flavors">Ваніль · Вишня | Чорне · Чорно-біле · Біле</p>
+          <ul class="product-card__advantages">
+            <li>Хрустке печиво + ніжна кремова начинка</li>
+            <li>Дизайн з машинами — улюблений у дітей</li>
+            <li>Без штучних барвників</li>
+            <li>Зручний перекус на кожен день</li>
+          </ul>
+        </div>
+
+        <!-- ELLY -->
+        <div class="product-card" data-brand="elly" id="elly">
+          <div class="product-card__badge elly">Elly</div>
+          <div class="product-card__emoji">☁️</div>
+          <h3 class="product-card__name">Маршмелоу-десерт</h3>
+          <p class="product-card__flavors">Кокос · Персик · Вишня · Глазуровані</p>
+          <ul class="product-card__advantages">
+            <li>М'який повітряний десерт — тане в роті</li>
+            <li>Шоколадна глазур та кокосова стружка</li>
+            <li>10 індивідуальних десертів в упаковці</li>
+            <li>Альтернатива класичним солодощам</li>
+          </ul>
+        </div>
+
+        <div class="product-card" data-brand="elly">
+          <div class="product-card__badge elly">Elly</div>
+          <div class="product-card__emoji">🍫</div>
+          <h3 class="product-card__name">Глазуровані батончики</h3>
+          <p class="product-card__flavors">Вишня · Банан · Вершковий · Апельсин | Темний / Молочний / Білий шоколад</p>
+          <ul class="product-card__advantages">
+            <li>Повітряний маршмелоу у шоколаді</li>
+            <li>Яскраві та незвичайні смакові поєднання</li>
+            <li>Формат імпульсної покупки</li>
+            <li>Яскравий дизайн — видно на полиці</li>
+          </ul>
+        </div>
+
+        <div class="product-card" data-brand="elly">
+          <div class="product-card__badge elly">Elly</div>
+          <div class="product-card__emoji">😊</div>
+          <h3 class="product-card__name">Smile-bloom & Smile-face</h3>
+          <p class="product-card__flavors">До 7 смаків в одній пачці</p>
+          <ul class="product-card__advantages">
+            <li>Жувальний маршмелоу у форматі гри</li>
+            <li>До 7 смаків — збери всі!</li>
+            <li>Зручне пакування-дойпак</li>
+            <li>Ідеально для дітей і спонтанних покупок</li>
+          </ul>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <section class="section contact" id="contact">
-    <div class="container contact-card reveal">
-      <div class="contact-copy">
-        <img src="assets/cutouts/sweet-bakers-logo.png" alt="Sweet Bakers" class="contact-logo">
-        <h2>Sweet Bakers виглядає як виробник, якому довіряєш ще до першої детальної розмови про SKU.</h2>
-        <p>Цю версію можна далі масштабувати в корпоративний B2B-сайт, експортну презентацію, переговорний sales-інструмент або окремі бренд-сторінки з детальними описами, перевагами та фокусом на конкретні канали продажу.</p>
-      </div>
-      <div class="contact-actions">
-        <a href="mailto:hello@sweetbakers.ua" class="btn btn--primary">Написати компанії</a>
-        <a href="#top" class="btn btn--secondary">Повернутися нагору</a>
+  <!-- WHY US -->
+  <section class="whyus">
+    <div class="container">
+      <div class="section-label">Чому ми</div>
+      <h2 class="section-title">Наші <span>переваги</span></h2>
+      <div class="whyus__grid">
+        <div class="why-card">
+          <div class="why-card__icon">🏭</div>
+          <h3>Власне виробництво</h3>
+          <p>Контроль якості на кожному етапі — від рецептури до упаковки.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-card__icon">💛</div>
+          <h3>Преміум за доступною ціною</h3>
+          <p>Якість, що не поступається імпортним аналогам, але за ціною для кожного.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-card__icon">🎨</div>
+          <h3>Яскравий дизайн</h3>
+          <p>Упаковка, яка одразу помітна на полиці і приваблює покупця.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-card__icon">🇺🇦</div>
+          <h3>Зроблено в Україні</h3>
+          <p>Підтримуємо вітчизняне виробництво та українських споживачів.</p>
+        </div>
       </div>
     </div>
   </section>
-</main>
 
-<footer class="footer">
-  <div class="container footer__grid">
-    <div>
-      <strong>Sweet Bakers</strong>
-      <p>Виробник брендів Molinero, Boni Sano, Rodeo та Elly.</p>
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-label">Контакти</div>
+      <h2 class="section-title">Давайте <span>співпрацювати</span></h2>
+      <div class="contact__grid">
+        <div class="contact__info">
+          <p class="contact__intro">Зацікавлені у нашій продукції? Хочете стати партнером або замовити постачання? Напишіть нам — і ми зв'яжемося з вами найближчим часом.</p>
+          <div class="contact__details">
+            <div class="contact__item">
+              <span class="contact__icon">📞</span>
+              <div>
+                <div class="contact__label">Телефон</div>
+                <a href="tel:+380000000000" class="contact__val">+38 (000) 000-00-00</a>
+              </div>
+            </div>
+            <div class="contact__item">
+              <span class="contact__icon">✉️</span>
+              <div>
+                <div class="contact__label">Email</div>
+                <a href="mailto:info@sweetbakers.ua" class="contact__val">info@sweetbakers.ua</a>
+              </div>
+            </div>
+            <div class="contact__item">
+              <span class="contact__icon">📍</span>
+              <div>
+                <div class="contact__label">Адреса</div>
+                <span class="contact__val">Україна</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact__form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Ваше ім'я" required />
+          </div>
+          <div class="form-group">
+            <input type="tel" id="phone" placeholder="Номер телефону" required />
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Email" />
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="4" placeholder="Ваше повідомлення..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Надіслати заявку</button>
+          <div class="form-success" id="formSuccess">✅ Дякуємо! Ми зв'яжемося з вами незабаром.</div>
+        </form>
+      </div>
     </div>
-    <div>
-      <strong>Призначення сайту</strong>
-      <p>Клієнтський сайт для презентацій, продажів і швидкого знайомства з компанією, брендами та продуктовими категоріями.</p>
-    </div>
-    <div>
-      <strong>Навігація</strong>
-      <a href="#brands">Бренди</a>
-      <a href="#portfolio">Портфоліо</a>
-      <a href="#sales">Чому це продається</a>
-    </div>
-  </div>
-</footer>
+  </section>
 
-<script src="script.js"></script>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__logo">
+          <svg viewBox="0 0 180 60" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="58" cy="20" rx="18" ry="13" fill="#fff3e8"/>
+            <ellipse cx="48" cy="17" rx="10" ry="9" fill="#fff3e8"/>
+            <ellipse cx="68" cy="17" rx="10" ry="9" fill="#fff3e8"/>
+            <rect x="40" y="27" width="36" height="6" rx="3" fill="#fff3e8"/>
+            <text x="85" y="24" font-family="Georgia,serif" font-size="16" font-style="italic" fill="#fff3e8">Sweet</text>
+            <text x="82" y="44" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#fff3e8">Bakers</text>
+            <line x1="82" y1="50" x2="170" y2="50" stroke="#fff3e8" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="footer__text">
+          <p>© 2025 Sweet Bakers. Усі права захищені.</p>
+          <p>Вироблено в Україні з любов'ю 🇺🇦</p>
+        </div>
+        <nav class="footer__nav">
+          <a href="#about">Про нас</a>
+          <a href="#brands">Бренди</a>
+          <a href="#products">Продукція</a>
+          <a href="#contact">Контакти</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
